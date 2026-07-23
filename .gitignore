@@ -1,0 +1,36 @@
+# Datasets and generated outputs
+data/
+test/
+outputs/
+*.csv
+*.npz
+*.pkl
+*.pickle
+*.joblib
+
+# Trained models
+model/
+models/
+*.h5
+*.keras
+
+# Jupyter and Python
+.ipynb_checkpoints/
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Editors and operating systems
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs and temporary files
+*.log
+*.tmp
